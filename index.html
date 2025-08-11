@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parquímetro Digital</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="parquimetro-container">
+        <h1>Parquímetro Digital</h1>
+        
+        <div class="display">
+            <p id="tempo-display">Tempo: 00:00</p>
+            <p id="valor-display">Valor: R$ 0,00</p>
+            <p id="troco-display">Troco: R$ 0,00</p>
+        </div>
+        
+        <div class="controles">
+            <input type="number" id="valor-inserido" placeholder="Valor em R$" min="0" step="0.01">
+            <button id="btn-calcular">Calcular Tempo</button>
+            <button id="btn-reiniciar">Reiniciar</button>
+        </div>
+        
+        <div class="tarifas">
+            <h3>Tarifas:</h3>
+            <p>R$ 1,00 = 15 minutos</p>
+            <p>R$ 4,00 = 1 hora</p>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
